@@ -1,0 +1,15 @@
+Name: Arjun Mehta
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Experience:
+3 years
+
+Skills:
+Python, SQL, Machine Learning, Pandas, Git, REST API, Docker
+
+Experience Summary:
+Worked as a software engineer.
+Developed Python applications and machine learning models.
+Built REST APIs and containerized applications using Docker.

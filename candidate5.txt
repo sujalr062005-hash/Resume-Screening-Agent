@@ -1,0 +1,15 @@
+Name: Sneha Rao
+
+Education:
+Bachelor of Engineering in Electronics and Communication Engineering
+
+Experience:
+2 years
+
+Skills:
+Python, SQL, Git, REST API, Docker
+
+Experience Summary:
+Worked as a Python developer.
+Developed REST APIs and worked with SQL databases.
+Used Docker and Git for application development.

@@ -1,0 +1,14 @@
+Name: Aditya Verma
+
+Education:
+Bachelor of Engineering in Mechanical Engineering
+
+Experience:
+4 years
+
+Skills:
+Python, Git
+
+Experience Summary:
+Worked in automation engineering.
+Used Python for scripting and automation tasks.

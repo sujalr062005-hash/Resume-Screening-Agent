@@ -1,0 +1,25 @@
+[
+    {
+        "rank": 1,
+        "candidate": "candidate9.txt",
+        "final_score": 75.8,
+        "skill_score": 66.67,
+        "experience_score": 100,
+        "education_score": 100,
+        "nlp_score": 27.55,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "REST API",
+            "Git",
+            "AWS",
+            "Docker"
+        ],
+        "missing_skills": [
+            "Machine Learning",
+            "Pandas",
+            "Scikit-learn"
+        ],
+        "reasoning": "Final score: 75.80%. moderate technical skill match; meets or exceeds the required experience; has the required bachelor's-level education; low textual similarity with the JD. Missing skills include: Machine Learning, Pandas, Scikit-learn."
+    }
+]

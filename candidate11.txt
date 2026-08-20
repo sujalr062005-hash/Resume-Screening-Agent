@@ -1,0 +1,17 @@
+Name: Divya Shah
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Experience:
+6 years
+
+Skills:
+Python, SQL, Machine Learning, Pandas, Scikit-learn,
+REST API, Git, AWS, Docker
+
+Experience Summary:
+Worked as a machine learning engineer.
+Developed machine learning systems using Python.
+Built data pipelines, REST APIs and deployed services
+using AWS and Docker.

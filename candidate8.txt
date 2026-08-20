@@ -1,0 +1,15 @@
+Name: Rohan Das
+
+Education:
+Bachelor of Technology in Computer Science
+
+Experience:
+3 years
+
+Skills:
+Python, Machine Learning, Pandas, Scikit-learn, SQL, Git
+
+Experience Summary:
+Worked on machine learning projects.
+Built predictive models using Python and scikit-learn.
+Performed data analysis using pandas.

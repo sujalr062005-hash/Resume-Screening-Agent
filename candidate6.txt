@@ -1,0 +1,14 @@
+Name: Vikram Singh
+
+Education:
+Bachelor of Computer Applications
+
+Experience:
+1 year
+
+Skills:
+Python, SQL, Pandas, Git
+
+Experience Summary:
+Worked as a junior Python developer.
+Performed data analysis using pandas and worked with SQL.

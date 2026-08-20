@@ -1,0 +1,14 @@
+Name: Karan Joshi
+
+Education:
+Bachelor of Engineering in Electronics Engineering
+
+Experience:
+2 years
+
+Skills:
+Python, Machine Learning, Git, AWS
+
+Experience Summary:
+Worked on machine learning applications using Python.
+Used AWS for deployment and Git for version control.

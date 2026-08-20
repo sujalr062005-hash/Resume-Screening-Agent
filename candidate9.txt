@@ -1,0 +1,16 @@
+Name: Kavya Menon
+
+Education:
+Bachelor of Technology in Information Technology
+
+Experience:
+2 years
+
+Skills:
+Python, SQL, REST API, Git, AWS, Docker
+
+Experience Summary:
+Worked as a backend developer.
+Developed Python REST APIs.
+Worked with SQL databases and deployed services on AWS.
+Used Docker for deployment.

@@ -1,0 +1,2 @@
+Rank,Candidate,Final Score,Skill Score,Experience Score,Education Score,NLP Score,Matched Skills,Missing Skills,Reasoning
+1,candidate9.txt,75.8,66.67,100,100,27.55,"Python, SQL, REST API, Git, AWS, Docker","Machine Learning, Pandas, Scikit-learn","Final score: 75.80%. moderate technical skill match; meets or exceeds the required experience; has the required bachelor's-level education; low textual similarity with the JD. Missing skills include: Machine Learning, Pandas, Scikit-learn."

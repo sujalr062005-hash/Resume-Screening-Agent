@@ -1,0 +1,17 @@
+Name: Ananya Sharma
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Experience:
+3 years
+
+Skills:
+Python, SQL, Machine Learning, Pandas,
+Scikit-learn, Git, AWS
+
+Experience Summary:
+Worked as a Python developer and machine
+learning engineer. Developed machine learning
+models and data processing pipelines.
+Worked with SQL databases and AWS.

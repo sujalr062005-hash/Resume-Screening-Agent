@@ -1,0 +1,27 @@
+Junior Machine Learning Engineer
+
+We are looking for a Junior Machine Learning Engineer.
+
+Requirements:
+
+- Bachelor's degree in Computer Science, Information Technology,
+  Electronics or related engineering field.
+- 2+ years of relevant experience.
+- Strong Python programming skills.
+- Experience with Machine Learning.
+- Strong SQL knowledge.
+- Experience with pandas and scikit-learn.
+- Knowledge of REST APIs.
+- Familiarity with Git.
+- AWS knowledge is preferred.
+- Docker experience is a plus.
+
+Responsibilities:
+
+- Develop machine learning models.
+- Clean and analyze datasets.
+- Build Python data processing pipelines.
+- Work with SQL databases.
+- Develop REST APIs.
+- Work with software engineers.
+- Deploy models to cloud environments.
